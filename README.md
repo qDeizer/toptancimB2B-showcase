@@ -1,66 +1,37 @@
-# Toptancım (Demo) — B2B Toptancı ↔ Müşteri Ticaret Uygulaması
+# Toptancım · Toptancı ve perakendeci için yapay zekâ destekli B2B platform
 
-**Toptancım**, toptancılar ile müşteriler (perakendeciler) arasındaki B2B sipariş ve tahsilat süreçlerini tek bir akışta toplayan bir **demo/prototip** uygulamadır.
+**Toptancı ile perakendeci arasındaki sipariş, müşteriye özel fiyat, cari ve tahsilat akışını uçtan uca yöneten; yapay zekâ iş analizi, makine öğrenmesi önerileri ve ürün görseli stüdyosunu tek üründe birleştiren B2B platform.**
 
-Bu proje; ürün/varyant yönetimi, müşteri bazlı fiyatlandırma (etiket), çoklu sepet ile sipariş oluşturma, sipariş onay/teslim akışı ve finansal işlemlerin karşılıklı onayı gibi temel senaryoları **uçtan uca** göstermeyi hedefler.
+*An AI-powered B2B ordering, pricing and collections platform for wholesalers and retailers.*
 
-> **Not:** Bu repo bir **demo** niteliğindedir. Üretim ortamı (production) ihtiyaçları için güvenlik, ölçeklenebilirlik, loglama/izleme, hata yönetimi, test kapsamı ve CI/CD gibi başlıklar ayrıca ele alınmalıdır. link üzerinden projeyi deneyebilirsiniz.
+> Bu depo ürünün **ön gösterimidir**. Kaynak kodu kapalıdır.
 
----
+## Ne yapar?
 
-## İçindekiler
-- [Proje Tanıtımı](#proje-tanıtımı)
-- [Kullanılan Teknolojiler](#kullanılan-teknolojiler)
-- [Ekran Akışı (Senaryolu Demo)](#ekran-akışı-demo)
-- [İleride Eklenmesi Planlanan Özellikler](#ileride-eklenmesi-planlanan-özellikler)
+### Yapay zekâ
+- **İş analizi asistanı.** Toptancı, işletme verisini doğal dille sorgular (ör. "bu ay en çok hangi ürün sattı?").
+- **Öneri ve tahmin modelleri.** Makine öğrenmesi modelleri benzer müşterilere ürün önerir ve satış trendini tahmin eder.
+- **Ürün görseli stüdyosu.** Bir referans görselden katalog için ürün görseli üretir.
 
----
+### Toptancı paneli
+- Beklenen ciro, kâr, açık alacak ve ürün hareketleri grafiklerle izlenir.
+- Canlı konumlu saha rota planı, raf / stok ve araç yükleme yönetimi.
+- Ürün ve varyant yönetimi, müşteri etiketlerine göre fiyatlandırma.
 
-## Proje Tanıtımı
-
-### Amaç
-B2B ticarette en çok zaman kaybettiren noktalar genellikle şuralarda ortaya çıkar:
-- ürünlerin güncel tutulması (varyant/stock/fiyat),
-- müşteriyle siparişin mutabakata bağlanması,
-- teslimat sonrası tahsilat/finans kayıtlarının doğru ve hızlı işlenmesi,
-- müşteri segmentine göre fiyatların yönetilmesi.
-
-**Toptancım**, bu problemleri tek bir uygulama akışında birleştirerek:
-- **müşteri tarafında** hızlı alışveriş ve sepet yönetimi,
-- **toptancı tarafında** ürün & sipariş kontrolü ve finansal onay mekanizması
-sunmayı amaçlar.
-
-### Vizyon
-- Toptancı ile müşteri arasındaki “WhatsApp/telefonla sipariş + manuel takip” alışkanlığını,
-  **izlenebilir**, **onaylı**, **şeffaf** ve **gerçek zamanlı** bir dijital sisteme dönüştürmek.
-- Sipariş, teslim ve finans adımlarını “tek bir zincirin halkaları” gibi birbirine bağlamak:
-  **Sepet → Sipariş Onayı → Teslim → Ticari İşlem → Finansal Kayıt**.
+### Sipariş ve finans akışı
+- Müşteri tarafında vitrin, çoklu sepet ve sipariş onayı.
+- Toptancı tarafında sipariş onayı, düzenleme ve teslim; teslimle birlikte ticari işlemin cariye işlenmesi.
+- Finansal işlemlerin kanıt fotoğrafıyla kaydı ve iki tarafın karşılıklı onayı; değişiklikler iki tarafta da anlık görünür.
 
 ### Roller
-- **Müşteri (Alıcı):** Ürünleri gezer, varyant seçer, sepete ekler, birden fazla sepet oluşturur, siparişi onaylar, finansal işlem oluşturur/iptal talebi açar.
-- **Toptancı (Satıcı):** Ürün & varyant yönetir, siparişi onaylar/düzenler/teslim eder, finansal işlemi onaylar/reddeder, müşterileri etiketleyerek fiyat politikasını yönetir.
+- **Müşteri (perakendeci):** ürünleri gezer, varyant seçer, birden fazla sepet oluşturur, siparişi onaylar, finansal işlem oluşturur ya da iptal talebi açar.
+- **Toptancı:** ürünleri, siparişleri, teslimatları ve tahsilatı yönetir; müşterileri etiketleyerek fiyat politikasını belirler.
 
 ---
 
-## Kullanılan Teknolojiler
+## İlk sürümün ekran akışı
 
-### Frontend
-- **Flutter** (Mobil/Web)
-- **Provider** (state management)
-- `http`, `shared_preferences`
-- **Google Maps** entegrasyonu (harita desteği)
-- **Socket** tabanlı gerçek zamanlı güncellemeler (örn. finansal işlemin iki tarafta anlık görünmesi)
-
-### Backend
-- **Node.js + Express**
-- **PostgreSQL**
-- **JWT** tabanlı kimlik doğrulama + yetkilendirme
-- Dosya yükleme altyapısı (örn. finansal işlem kanıt fotoğrafı)
-- **Socket** altyapısı (gerçek zamanlı akış)
-
-
-
-## Ekran Akışı (Demo)
+Aşağıdaki ekranlar ürünün ilk sürümünden; sipariş ve finans akışını baştan sona gösterir.
 
 
 ---
@@ -338,20 +309,7 @@ Toptancı, müşteri ilişkisini tek ekrandan yönetebilir.
 
 ---
 
-## İleride Eklenmesi Planlanan Özellikler
-
-### Dashboard
-- Toptancının belirli etiketteki kişilere götüreceği malların listesi (örnk:pazartesi gideceklerim.)
-- Yaklaşan borçları
-- günlük/Haftalık tahmini kazanç
-- Kişi haritalarından referans alarak hızlı rota oluşturma
-- Hızlı etkileşimler (Kişilere anlık Toptancınız yolda gibi bildirimler gönderebilme)
-
-### AI desteği
-- Mevcut finansal analiz
-- Straji önerileri
-- mcp desteği ile komut verebilme
-- 
+## Yol haritası
 
 ### Sipariş & Lojistik
 - Kargo/teslimat takip entegrasyonu (durum akışı + takip no)
@@ -375,3 +333,6 @@ Toptancı, müşteri ilişkisini tek ekrandan yönetebilir.
 - Loglama/izleme (Sentry, Prometheus/Grafana vb.)
 - Offline mod (kritik ekranlar için)
 
+---
+
+Geliştiren: **Taha Arvas** · [LinkedIn](https://www.linkedin.com/in/taha-arvas/) · [GitHub](https://github.com/qDeizer)
