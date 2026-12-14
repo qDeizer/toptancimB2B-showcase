@@ -29,6 +29,25 @@
 
 ---
 
+## Güncel sürümden ekranlar
+
+**Ürün kataloğu, medya galerisi ve yapay zekâ ürün görseli stüdyosu.** Toptancı depodaki ham ürün fotoğraflarından referans seçer, istemi yazar; stüdyo katalog için temiz bir ürün görseli üretir.
+
+![Ürünlerim, Medyam ve AI Visual Generator](./media/01-urunler-ve-ai-gorsel.jpg)
+
+**Sipariş, finans ve Analiz+.** Gelen siparişler duruma göre (yeni, hazırlanan, kargoda, teslim edilen) izlenir; finansal durum alacak, borç ve cariyi tek ekranda toplar; Analiz+ satış ve tahsilatı muhasebe bakışıyla özetler, yapay zekâ asistanı işletme verisine doğal dille cevap verir.
+
+![Gelen siparişler, finansal durum ve Analiz+](./media/02-siparis-finans-analiz.jpg)
+
+<table>
+<tr>
+<td width="62%"><img src="./media/03-mimari.jpg" alt="Sistem mimarisi"><br><sub>Üst görünüm sistem mimarisi</sub></td>
+<td width="38%"><img src="./media/04-saha-is-akisi.jpg" alt="Günlük saha iş akışı"><br><sub>Günlük saha operasyonunun uçtan uca akışı</sub></td>
+</tr>
+</table>
+
+---
+
 ## İlk sürümün ekran akışı
 
 Aşağıdaki ekranlar ürünün ilk sürümünden; sipariş ve finans akışını baştan sona gösterir.
